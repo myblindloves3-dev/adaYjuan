@@ -1,0 +1,265 @@
+@import url("https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Great+Vibes&display=swap");
+
+#card {
+  height: 500px;
+  width: 800px;
+  margin: 5em auto;
+  position: fixed;
+  top: -15px;
+  left: 25%;
+  display: flex;
+  visibility: hidden;
+}
+
+/* Estilos para dispositivos móviles */
+@media only screen and (max-width: 600px) {
+  #card {
+    width: 90%; /* Reducir el ancho para dispositivos móviles */
+    height: auto; /* Permitir que la altura se ajuste automáticamente */
+    margin: 2em auto; /* Ajustar el margen */
+    position: static; /* Cambiar la posición a estática para que no sea fija */
+    visibility: none; /* Hacer que el elemento sea visible */
+    top: 50px;
+  }
+
+  .side.side.one {
+    display: none;
+  }
+
+  #card p {
+    padding-left: 0 !important; /* Eliminar el relleno a la izquierda en dispositivos móviles */
+    padding-right: 0 !important; /* Eliminar el relleno a la derecha en dispositivos móviles */
+    font-size: 1.3em !important;
+  }
+
+  .valentines-day {
+    position: fixed;
+    top: 15%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+}
+
+/* --- REEMPLAZA ESTO EN TU CSS --- */
+
+#card h2 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 2.5em; /* Reducido un poco para que no se salga */
+  margin: 10px 0;
+  color: #d81b60;
+  text-align: center;
+  width: 100%; /* Asegura que se mantenga al centro */
+}
+
+#card p {
+  font-family: 'Dancing Script', cursive;
+  font-size: 1.4em; /* Tamaño ajustado para que quepa todo el mensaje */
+  text-align: center; /* Centrado se ve más romántico */
+  padding: 0 20px; /* Margen interno para que no toque los bordes */
+  line-height: 1.2; /* Espaciado entre líneas para que no se amontone */
+  color: #5d4037;
+  word-wrap: break-word; /* Forza a que las palabras largas no se salgan */
+}
+
+.side {
+  background-color: #e0f4f7 !important;
+  height: 550px;
+  width: 400px;
+  padding: 10px;
+}
+
+/* 2. Asegúrate de que las caras sean transparentes para que se vea el celeste */
+.side.one {
+  width: 320px;
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+  transform: skew(10deg, 20deg);
+  position: relative;
+  overflow: visible; 
+  background: #e0f4f7 !important; /* Forzamos el celeste crema */
+}
+
+.side.two {
+  transform: skew(10deg, -15deg);
+  background: #e0f4f7 !important; /* Forzamos el celeste crema */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+  /* Fondo rosa suave o degradado romántico */
+  background: radial-gradient(circle, #ffb3ba, #ff66b2);
+  font-family: 'Sacramento', cursive;
+  overflow: hidden;
+}
+
+.valentines-day {
+  position: relative;
+  cursor: pointer;
+}
+
+.envelope {
+  position: relative;
+  filter: drop-shadow(0 0 25px rgba(0, 0, 0, 0.3));
+}
+
+.envelope:before {
+  content: "";
+  position: absolute;
+  width: 254px;
+  height: 254px;
+  background-color: #ff9494;
+  transform: rotate(-45deg);
+  border-radius: 0 15px 0 0;
+  left: -37px;
+  top: -82px;
+}
+
+.envelope:after {
+  content: "";
+  position: absolute;
+  background-color: #ff9494;
+  width: 360px;
+  height: 225px;
+  left: -90px;
+  top: 45px;
+}
+
+.heart {
+  position: relative;
+  background-color: #e01911;
+  display: inline-block;
+  height: 180px;
+  top: 50px;
+  left: 0;
+  transform: rotate(-45deg);
+  width: 180px;
+  filter: drop-shadow(0 -10px 25px rgba(0, 0, 0, 0.3));
+  transition: 0.5s;
+}
+
+.heart:before,
+.heart:after {
+  content: "";
+  background-color: #e01911;
+  border-radius: 50%;
+  height: 180px;
+  width: 180px;
+  position: absolute;
+}
+
+.heart:before {
+  top: -100px;
+  left: 0;
+}
+
+.heart:after {
+  left: 100px;
+  top: 0;
+}
+
+.front {
+  position: absolute;
+  width: 0;
+  height: 0;
+  border-right: 190px solid #fbd2d2;
+  border-top: 113px solid transparent;
+  border-bottom: 113px solid transparent;
+  top: 44px;
+  left: 80px;
+  z-index: 4;
+}
+
+.front:before {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 0;
+  border-left: 190px solid #fbd2d2;
+  border-top: 113px solid transparent;
+  border-bottom: 113px solid transparent;
+  top: -113px;
+  left: -170px;
+}
+
+.front:after {
+  width: 0;
+  height: 0;
+  position: absolute;
+  content: "";
+  border-bottom: 150px solid #fce7e9;
+  border-right: 180px solid transparent;
+  border-left: 180px solid transparent;
+  top: -36px;
+  left: -170px;
+}
+
+.text {
+  position: absolute;
+  font-family: arial;
+  letter-spacing: 3.5px;
+  text-align: center;
+  color: white;
+  z-index: 2;
+  top: 80px;
+  left: 15px;
+  transition: 0.5s;
+}
+
+.valentines-day:hover .heart {
+  transform: translateY(-50px) rotate(-45deg);
+}
+
+.valentines-day:hover .text {
+  transform: translateY(-50px);
+}
+
+/* Corazón con latido y brillo */
+.side.one .fa-heart {
+  font-size: 8em;
+  color: #ff0000;
+  /* Combinamos latido y brillo en una sola animación */
+  animation: heartGlow 1.5s ease-in-out infinite alternate;
+  /* Sombra base para dar profundidad */
+  cursor: pointer !important;
+  filter: drop-shadow(0 0 10px rgba(255, 0, 0, 0.5));
+}
+
+@keyframes heartGlow {
+  0% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 5px rgba(255, 0, 0, 0.4));
+  }
+  100% {
+    transform: scale(1.25);
+    /* El brillo se intensifica cuando el corazón crece */
+    filter: drop-shadow(0 0 30px rgba(255, 0, 127, 0.9)) 
+            drop-shadow(0 0 50px rgba(255, 0, 0, 0.6));
+  }
+}
+
+/* Estilos para dispositivos móviles */
+@media screen and (max-width: 600px) {
+  #card {
+    width: 90%;
+    max-width: 90%;
+    margin: 2em auto;
+  }
+
+  .side {
+    width: 90%;
+    max-width: 90%;
+    margin: 0 auto;
+  }
+
+  .text {
+    font-size: 1em; /* Ajuste del tamaño de fuente */
+  }
+}
